@@ -102,3 +102,14 @@ La foto 1 de cada giro es la portada (horizontal).
 - cafe/4.jpg · ID 39031263 · https://www.pexels.com/photo/cozy-cafe-interior-with-indoor-plants-39031263/ · Interior cálido de cafetería con plantas y mesa de madera (recortada: se quitó a la izquierda un vidrio con menú escrito)
 - cafe/5.jpg · ID 22674142 · https://www.pexels.com/photo/grain-bar-cafe-coffee-art-22674142/ · Granos de café tostado saliendo de un frasco
 - cafe/6.jpg · ID 302899 · https://www.pexels.com/photo/person-performing-coffee-art-302899/ · Manos sirviendo leche y haciendo arte latte
+
+## mariscos
+
+Agregado el 2026-12-08 (mismo CDN y licencia Pexels).
+
+- mariscos/1.jpg · ID 33674283 · https://www.pexels.com/photo/delicious-salmon-ceviche-with-fresh-garnishes-33674283/ · Ceviche en tazón de vidrio con cebolla morada y cilantro (portada)
+- mariscos/2.jpg · ID 1998920 · https://www.pexels.com/photo/cooked-food-1998920/ · Camarones asados con chile y salsa en plato oscuro
+- mariscos/3.jpg · ID 35983504 · https://www.pexels.com/photo/crispy-fish-taco-with-fresh-salsa-on-dark-plate-35983504/ · Taco de pescado capeado con pico de gallo
+- mariscos/4.jpg · ID 16082424 · https://www.pexels.com/photo/facade-of-fish-tacos-restaurant-16082424/ · Fachada de un local de tacos de pescado en Todos Santos, B.C.S.
+- mariscos/5.jpg · ID 17198860 · https://www.pexels.com/photo/delicious-spicy-shrimps-17198860/ · Camarones enchilados en cazuela
+- mariscos/6.jpg · ID 11653557 · https://www.pexels.com/photo/fried-fish-and-grilled-vegetables-11653557/ · Pescado a la plancha con verduras asadas
